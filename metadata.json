@@ -1,0 +1,6 @@
+{
+  "name": "Video Terminal",
+  "description": "Real-time WebGL2 ASCII/Unicode matrix video processor and exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="20" fill="#000000" />
+  <rect x="2" y="2" width="124" height="124" rx="18" fill="none" stroke="#174D23" stroke-width="2" />
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle" xml:space="preserve">
+    <text x="64" y="26" fill="#22FF33">%#%@$@#%</text>
+    <text x="64" y="36" fill="#22FF33">&amp;%@@$$%@%@</text>
+    <text x="64" y="46" fill="#1EEA2D">$&amp;#/√+@$%#&amp;</text>
+    <text x="64" y="56" fill="#1CE02A">=+\\=/√\+=#</text>
+    <text x="64" y="66" fill="#18CC24">/*+√#@$%++@</text>
+    <text x="64" y="76" fill="#15B41E">- *√+  /\#*</text>
+    <text x="64" y="86" fill="#18CC24">/% *=$+ %#</text>
+    <text x="64" y="96" fill="#16BA20">$+*√=#@@&amp;</text>
+    <text x="64" y="106" fill="#0E7814">√√+=*+%</text>
+  </g>
+</svg>

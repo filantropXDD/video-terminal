@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --vt-bg: #000000;
+    --vt-surface: #060b07;
+    --vt-surface-alt: #0b140d;
+    --vt-accent: #22ff33;
+    --vt-accent-dim: #0b4f1a;
+    --vt-text: #d9ffe0;
+    --vt-text-muted: #6ba876;
+    --vt-border: #174d23;
+  }
+
+  html,
+  body {
+    background-color: var(--vt-bg);
+    color: var(--vt-text);
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+.font-ui-sans {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+.font-terminal {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom terminal range slider styling */
+input[type="range"].vt-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 0;
+  background: var(--vt-border);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].vt-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 16px;
+  background: var(--vt-accent);
+  border: 1px solid #000000;
+  cursor: pointer;
+}
+
+input[type="range"].vt-slider::-moz-range-thumb {
+  width: 12px;
+  height: 16px;
+  border-radius: 0;
+  background: var(--vt-accent);
+  border: 1px solid #000000;
+  cursor: pointer;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--vt-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--vt-border);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vt-accent-dim);
+}
